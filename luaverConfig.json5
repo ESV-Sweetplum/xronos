@@ -9,6 +9,7 @@
     devVersionInPluginName: false,
     buildVersionInPluginName: true,
     sources: [
+        "QParcel",
         "plugin",
     ],
     lineSeparator: "\n",

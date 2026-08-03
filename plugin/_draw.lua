@@ -1,6 +1,6 @@
-imgui.Begin(PLUGIN_NAME)
+local curTime = state.UnixTime
+local prevTime = state.GetValue('prevTime', curTime)
 
-imgui.Text('This is a template plugin.')
-imgui.Text('Made by: ' .. PLUGIN_AUTHOR)
+if math.floor(curTime / 1000) - math.floor(prevTime / 1000) == 1 then triggerTimeStep() end
 
-imgui.End()
+state.SetValue('prevTime', curTime)
