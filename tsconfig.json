@@ -10,10 +10,5 @@
         "target": "es6",
         "tsBuildInfoFile": "./dist/tsconfigRoot.tsbuildinfo"
     },
-    "include": [
-        "Luaver/src/**/*"
-    ],
-    "references": [
-        {"path": "modules"}
-    ]
+    "include": ["Luaver/src/**/*"]
 }
