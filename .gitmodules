@@ -4,6 +4,3 @@
 [submodule "QParcel"]
 	path = QParcel
 	url = https://github.com/ESV-Sweetplum/QParcel
-[submodule "Qparcel"]
-	path = Qparcel
-	url = https://github.com/ESV-Sweetplum/QParcel
