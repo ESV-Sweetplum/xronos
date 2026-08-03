@@ -1,0 +1,31 @@
+{
+    "name": "xronos",
+    "version": "v1",
+    "author": "plum.",
+    "description": "Tracks the flow of mapping time, with detailed breakdowns of your activity.",
+    "scripts": {
+        "compile": "tsc -b",
+        "dev": "npm run compile && node dist/watch",
+        "build": "npm run compile && node dist/build",
+        "watch": "npm run dev",
+        "update": "git submodule update --remote --recursive",
+        "setup": "npm i && npm run compile && node dist/utils/ensureConfigTypes && node dist/modules/setup"
+    },
+    "dependencies": {
+        "@inquirer/prompts": "^8.4.2",
+        "adm-zip": "^0.5.16",
+        "ahocorasick": "^1.0.2",
+        "chalk": "^5.6.2",
+        "chokidar": "^4.0.3",
+        "json5": "^2.2.3",
+        "luaparse": "^0.3.1",
+        "wrap-ansi": "^10.0.0"
+    },
+    "devDependencies": {
+        "@types/adm-zip": "^0.5.8",
+        "@types/ahocorasick": "^1.0.0",
+        "@types/inquirer": "^9.0.9",
+        "@types/luaparse": "^0.2.13",
+        "@types/node": "^25.6.0"
+    }
+}

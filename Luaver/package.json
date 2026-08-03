@@ -1,0 +1,40 @@
+{
+    "name": "luaver",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "compile": "tsc",
+        "dev": "npm run compile && node dist/watch",
+        "watch": "npm run dev",
+        "build": "npm run compile && node dist/build",
+        "update": "git submodule update --recursive --remote"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ESV-Sweetplum/Luaver.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/ESV-Sweetplum/Luaver/issues"
+    },
+    "homepage": "https://github.com/ESV-Sweetplum/Luaver#readme",
+    "dependencies": {
+        "adm-zip": "^0.5.16",
+        "ahocorasick": "^1.0.2",
+        "chalk": "^5.6.2",
+        "chokidar": "^4.0.3",
+        "json5": "^2.2.3",
+        "luaparse": "^0.3.1",
+        "wrap-ansi": "^10.0.0"
+    },
+    "devDependencies": {
+        "@types/adm-zip": "^0.5.8",
+        "@types/ahocorasick": "^1.0.0",
+        "@types/luaparse": "^0.2.13",
+        "@types/node": "^25.6.0"
+    }
+}

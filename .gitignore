@@ -1,0 +1,10 @@
+node_modules
+**/dist
+**/out
+**/builds
+.DS_Store
+config.yaml
+plugin.lua
+settings.ini
+intellisense.lua
+logs

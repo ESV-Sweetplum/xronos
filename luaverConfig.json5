@@ -1,0 +1,16 @@
+{
+    pluginVersion: "v1",
+    pluginName: "xronos",
+    pluginAuthor: "plum.",
+    pluginDescription: "Tracks the flow of mapping time, with detailed breakdowns of your activity.",
+    outDir: "/",
+    disableDefaultProcessors: false,
+    dontRandomizeSeed: false,
+    devVersionInPluginName: false,
+    buildVersionInPluginName: true,
+    sources: [
+        "plugin",
+    ],
+    lineSeparator: "\n",
+    workshopFolder: "",
+}
