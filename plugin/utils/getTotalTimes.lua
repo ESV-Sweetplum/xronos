@@ -8,8 +8,19 @@ function getTotalMapTime(mapName)
     if not (mapTimes and truthy(table.keys(mapTimes))) then return 0 end
     local time = 0
 
-    for k, v in pairs(times[mapName]) do
+    for k, _ in pairs(times[mapName]) do
         time = time + getTotalDiffTime(mapName, k)
+    end
+
+    return time
+end
+
+function getTotalTime()
+    if not (times and truthy(table.keys(times))) then return 0 end
+    local time = 0
+
+    for k, _ in pairs(times) do
+        time = time + getTotalMapTime(k)
     end
 
     return time
