@@ -36,8 +36,8 @@ function drawWidget()
     local activeTimeText = formatTime(times[metadata.song][metadata.diff].active, 'hh:mm:ss')
     local idleTimeText = 'Idle: ' .. formatTime(times[metadata.song][metadata.diff].idle, 'hh:mm:ss')
 
-    local largeFontSize = 62
-    local smallFontSize = 22
+    local largeFontSize = 62 * GAME_SIZE.x / 1920
+    local smallFontSize = 22 * GAME_SIZE.x / 1920
 
     ctx.AddText(
         imgui.GetFont(),
