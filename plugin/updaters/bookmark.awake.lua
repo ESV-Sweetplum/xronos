@@ -11,7 +11,7 @@ listen(function(action, type, fromLua)
 
     -- Upsert bookmark
     if not dataBookmark then
-        local bm = utils.CreateBookmark(-10000, table.stringify(times[metadata.song][metadata.diff]))
+        local bm = utils.CreateBookmark(-10000, table.stringify(data.times[metadata.song][metadata.diff]))
         actions.PerformSilently(utils.CreateEditorAction(action_type.AddBookmark, bm))
         dataBookmark = bm
     else
@@ -19,7 +19,7 @@ listen(function(action, type, fromLua)
             utils.CreateEditorAction(
                 action_type.EditBookmark,
                 dataBookmark,
-                table.stringify(times[metadata.song][metadata.diff])
+                table.stringify(data.times[metadata.song][metadata.diff])
             )
         )
     end
@@ -38,5 +38,7 @@ if dataBookmark then
         if tonumber(v) then givenMapTimes[k] = tonumber(v) end
     end
 
-    if times[metadata.song][metadata.diff].active == 0 then times[metadata.song][metadata.diff] = givenMapTimes end
+    if data.times[metadata.song][metadata.diff].active == 0 then
+        data.times[metadata.song][metadata.diff] = givenMapTimes
+    end
 end

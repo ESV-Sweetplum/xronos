@@ -1,5 +1,5 @@
 {
-    pluginVersion: "v1",
+    pluginVersion: "1",
     pluginName: "xronos",
     pluginAuthor: "plum.",
     pluginDescription: "Tracks the flow of mapping time, with detailed breakdowns of your activity.",

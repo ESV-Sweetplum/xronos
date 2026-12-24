@@ -1,1 +1,1 @@
-lastActive = state.UnixTime - (ACTIVE_TIMEOUT - INITIAL_TIMEOUT) * 1000 - 1
+lastActive = state.UnixTime - (data.config.activeTimeout - data.config.initialTimeout) * 1000 - 1
