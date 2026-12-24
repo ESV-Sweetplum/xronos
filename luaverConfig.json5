@@ -2,7 +2,7 @@
     pluginVersion: "1",
     pluginName: "xronos",
     pluginAuthor: "plum.",
-    pluginDescription: "Tracks the flow of mapping time, with detailed breakdowns of your activity.",
+    pluginDescription: "Tracks the flow of mapping time, with detailed breakdowns of your activity. Comes with many helpful telemetry widgets, all local.",
     outDir: "/",
     disableDefaultProcessors: false,
     dontRandomizeSeed: false,
